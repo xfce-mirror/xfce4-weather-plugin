@@ -1,0 +1,1756 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-weather-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-02 01:04+0100\n"
+"PO-Revision-Date: 2013-07-03 19:29+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/weather.desktop.in:4 panel-plugin/weather-config.ui:79
+msgid "Weather Update"
+msgstr "Renovātiō tempestātis"
+
+#: panel-plugin/weather.desktop.in:5
+msgid "Show current weather conditions"
+msgstr "Ostende condiciōnēs praesentēs tempestātis"
+
+#: panel-plugin/weather-config.ui:96
+msgid "_Help"
+msgstr "Au_xilium"
+
+#: panel-plugin/weather-config.ui:112 panel-plugin/weather-summary.c:1218
+msgid "_Close"
+msgstr "_Claude"
+
+#: panel-plugin/weather-config.ui:149
+msgid "Location _name:"
+msgstr "_Nōmen locī:"
+
+#: panel-plugin/weather-config.ui:163
+msgid "Latitud_e:"
+msgstr "Lātitū_dō:"
+
+#: panel-plugin/weather-config.ui:177
+msgid "L_ongitude:"
+msgstr "L_ongitūdō:"
+
+#: panel-plugin/weather-config.ui:191 panel-plugin/weather-config.ui:539
+msgid "Altitu_de:"
+msgstr "Al_titūdō:"
+
+#: panel-plugin/weather-config.ui:205
+msgid "_Timezone:"
+msgstr "_Zōna temporis:"
+
+#: panel-plugin/weather-config.ui:224
+msgid ""
+"Latitude specifies the north-south position of a point on the Earth's "
+"surface. If you change this value manually, you need to provide altitude and"
+" timezone manually too."
+msgstr "Lātitūdō situm locī in superficiē Terrae ad septentriōnem vel merīdiem indicat. Sī hunc valōrem manū mūtās, altitūdinem et zōnam temporis quoque manū indicāre dēbēs."
+
+#. TRANSLATORS: The degree sign is used like a unit for
+#. latitude, longitude, wind direction
+#: panel-plugin/weather-config.ui:239 panel-plugin/weather-config.ui:277
+#: panel-plugin/weather-data.c:533
+msgid "°"
+msgstr "°"
+
+#: panel-plugin/weather-config.ui:262
+msgid ""
+"Longitude specifies the east-west position of a point on the Earth's "
+"surface. If you change this value manually, you need to provide altitude and"
+" timezone manually too."
+msgstr "Longitūdō situm locī in superficiē Terrae ad orientem vel occidentem indicat. Sī hunc valōrem manū mūtās, altitūdinem et zōnam temporis quoque manū indicāre dēbēs."
+
+#: panel-plugin/weather-config.ui:300
+msgid ""
+"For locations outside Norway the elevation model that's used by the met.no webservice is not very good, so it's usually necessary to specify the altitude as an additional parameter, otherwise the reported values will not be correct.\n"
+"\n"
+"The plugin tries to auto-detect the altitude using the GeoNames webservice, but that might not always be correct too, so you can change it here.\n"
+"\n"
+"Altitude is given in meters above sea level, or alternatively in feet by changing the unit on the units page. It should match the real value roughly, but small differences will have no influence on the weather data. Inside Norway, this setting has no effect at all."
+msgstr "Extrā Norvēgiam forma altitūdinum quā servitium interretiāle met.no ūtitur nōn satis bona est. Itaque plērumque altitūdinem ut aliud parametrum indicāre necesse est; aliōquīn valōrēs ostēnsī nōn rēctī erunt.\n\nĪnsertum per servitium interretiāle GeoNames altitūdinem sponte invenīre cōnātur, sed etiam hic valor interdum falsus est; eum igitur hīc mūtāre potes.\n\nAltitūdō in metrīs suprā maris librāmentum indicātur, vel in pedibus sī ūnitātem in pāginā ūnitātum mūtās. Valōrī vērō ferē congruere dēbet, sed parvae differentiae dāta meteorologica nōn afficiunt. Intrā Norvēgiam haec optiō nihil efficit."
+
+#: panel-plugin/weather-config.ui:318 panel-plugin/weather-config.c:458
+msgid "feet"
+msgstr "pedēs"
+
+#: panel-plugin/weather-config.ui:336
+msgid ""
+"If the chosen location is not in your current timezone, then it is necessary to <i>put</i> the plugin into that other timezone for the times to be shown correctly. The proper timezone will be auto-detected via the GeoNames web service, but you might want to correct it if necessary.\n"
+"Leave this field empty to use the timezone set by your system. Invalid entries will cause the use of UTC time, but that may also depend on your system."
+msgstr "Sī locus sēlēctus nōn est in zōnā temporis tuā, necesse est īnsertum in illā aliā zōnā <i>pōnere</i>, ut tempora rēctē ostendantur. Zōna temporis apta per servitium interretiāle GeoNames sponte inveniētur, sed eam, sī opus est, mūtāre potes.\nHunc campum vacuum relinque ut zōnā temporis systēmatis tuī ūtāris. Sī falsa indideris, tempus UTC adhibēbitur, quamquam hoc quoque ā systēmate tuō pendēre potest."
+
+#: panel-plugin/weather-config.ui:354
+msgid ""
+"Change the name for the location to your liking. It is used for display and "
+"does not affect the location parameters in any way."
+msgstr "Nōmen locī ut libet mūtā. Tantum ad ostendendum adhibētur neque parametra locī ullō modō afficit."
+
+#: panel-plugin/weather-config.ui:365
+msgid "Change..."
+msgstr "Mūtā..."
+
+#: panel-plugin/weather-config.ui:369
+msgid "Search for a new location and auto-detect its parameters."
+msgstr "Quaere locum novum atque parametra eius sponte invenī."
+
+#: panel-plugin/weather-config.ui:434
+msgid ""
+"Please change location name to your liking and correct altitude and timezone"
+" if they are not auto-detected correctly."
+msgstr "Nōmen locī ut libet mūtā atque altitūdinem et zōnam temporis corrige sī nōn rēctē sponte inventae sunt."
+
+#: panel-plugin/weather-config.ui:464
+msgid "_Location"
+msgstr "_Locus"
+
+#: panel-plugin/weather-config.ui:483
+msgid "_Temperature:"
+msgstr "Tempe_rātūra:"
+
+#: panel-plugin/weather-config.ui:497
+msgid "Barometric _pressure:"
+msgstr "Pressiō _barometrica:"
+
+#: panel-plugin/weather-config.ui:511
+msgid "_Wind speed:"
+msgstr "Velōcitās ve_ntī:"
+
+#: panel-plugin/weather-config.ui:525
+msgid "Prec_ipitations:"
+msgstr "Pra_ecipitātiō:"
+
+#: panel-plugin/weather-config.ui:566
+msgid "Apparent te_mperature:"
+msgstr "Temperātūra _percepta:"
+
+#: panel-plugin/weather-config.ui:581
+msgid "Celsius (°C)"
+msgstr "Celsius (°C)"
+
+#: panel-plugin/weather-config.ui:582
+msgid "Fahrenheit (°F)"
+msgstr "Fahrenheit (°F)"
+
+#: panel-plugin/weather-config.ui:595
+msgid "Hectopascals (hPa)"
+msgstr "Hectopascalia (hPa)"
+
+#: panel-plugin/weather-config.ui:596
+msgid "Inches of mercury (inHg)"
+msgstr "Unciae hydrargyrī (inHg)"
+
+#: panel-plugin/weather-config.ui:597
+msgid "Pound-force per square inch (psi)"
+msgstr "Vīs librae per unciam quadrātam (psi)"
+
+#: panel-plugin/weather-config.ui:598
+msgid "Torr (mmHg)"
+msgstr "Torr (mmHg)"
+
+#: panel-plugin/weather-config.ui:611
+msgid "Kilometers per hour (km/h)"
+msgstr "Kilometra per hōram (km/h)"
+
+#: panel-plugin/weather-config.ui:612
+msgid "Miles per hour (mph)"
+msgstr "Mīlia passuum per hōram (mph)"
+
+#: panel-plugin/weather-config.ui:613
+msgid "Meters per second (m/s)"
+msgstr "Metra per secundum (m/s)"
+
+#: panel-plugin/weather-config.ui:614
+msgid "Feet per second (ft/s)"
+msgstr "Pedēs per secundum (ft/s)"
+
+#: panel-plugin/weather-config.ui:615
+msgid "Knots (kt)"
+msgstr "Nōdī (kt)"
+
+#: panel-plugin/weather-config.ui:628
+msgid "Millimeters (mm)"
+msgstr "Millimetra (mm)"
+
+#: panel-plugin/weather-config.ui:629
+msgid "Inches (in)"
+msgstr "Unciae (in)"
+
+#: panel-plugin/weather-config.ui:642
+msgid "Meters (m)"
+msgstr "Metra (m)"
+
+#: panel-plugin/weather-config.ui:643
+msgid "Feet (ft)"
+msgstr "Pedēs (ft)"
+
+#: panel-plugin/weather-config.ui:656
+msgid "Windchill/Heat index"
+msgstr "Frīgus ventī/index calōris"
+
+#: panel-plugin/weather-config.ui:657
+msgid "Windchill/Humidex"
+msgstr "Frīgus ventī/Humidex"
+
+#: panel-plugin/weather-config.ui:658
+msgid "Steadman"
+msgstr "Steadman"
+
+#: panel-plugin/weather-config.ui:659
+msgid "Quayle-Steadman"
+msgstr "Quayle-Steadman"
+
+#: panel-plugin/weather-config.ui:676
+msgid "_Units"
+msgstr "Ūn_itātēs"
+
+#: panel-plugin/weather-config.ui:695
+msgid ""
+"Available icon themes are listed here. You can add icon themes to "
+"$HOME/.config/xfce4/weather/icons (or the equivalent directory on your "
+"system). Information about how to create or use icon themes can be found in "
+"the README file. New icon themes will be detected every time you open this "
+"config dialog."
+msgstr "Hīc themata īcōnum quae praestō sunt recensentur. Themata īcōnum in $HOME/.config/xfce4/weather/icons (vel in directorium aequivalēns systēmatis tuī) addere potes. In plicā README īnfōrmātiōnēs dē thematibus īcōnum creandīs vel adhibendīs invenīrī possunt. Nova themata īcōnum invenientur quotiēns hunc dialogum optiōnum aperīs."
+
+#: panel-plugin/weather-config.ui:696
+msgid "_Icon theme:"
+msgstr "_Thema īcōnum:"
+
+#: panel-plugin/weather-config.ui:728
+msgid ""
+"Open the user icon themes directory in your file manager, creating it if "
+"necessary."
+msgstr "Aperī directorium thematum īcōnum ūtentis in administrātōre plicārum tuō. Id creā sī opus est."
+
+#: panel-plugin/weather-config.ui:745
+msgid "Use only a single _panel row"
+msgstr "Adhibe ūnum tantum ōrdinem ta_bulae"
+
+#: panel-plugin/weather-config.ui:749
+msgid ""
+"Check to always use only a single row on a multi-row panel and a small icon "
+"in deskbar mode."
+msgstr "Sēlige hanc optiōnem ut semper ūnō tantum ōrdine in tabulā multōrum ōrdinum ūtāris, atque parvā īcōne in modō tabulae laterālis."
+
+#: panel-plugin/weather-config.ui:776
+msgid "_Tooltip style:"
+msgstr "Fō_rma suggestūs:"
+
+#: panel-plugin/weather-config.ui:790
+msgid ""
+"Choose your preferred tooltip style. Some styles give a lot of useful data, "
+"some are clearer but provide less data on a glance."
+msgstr "Sēlige fōrmam suggestūs quam māvīs. Aliae fōrmae multa dāta ūtilia ostendunt, aliae clāriōrēs sunt sed pauciora dāta prīmō aspectū praebent."
+
+#: panel-plugin/weather-config.ui:792
+msgid "Simple"
+msgstr "Simplex"
+
+#: panel-plugin/weather-config.ui:793
+msgid "Verbose"
+msgstr "Plūra dāta"
+
+#: panel-plugin/weather-config.ui:818
+msgid "_Forecast layout:"
+msgstr "_Structūra praedictiōnis:"
+
+#: panel-plugin/weather-config.ui:833
+msgid "Days in columns"
+msgstr "Diēs in columnīs"
+
+#: panel-plugin/weather-config.ui:834
+msgid "Days in rows"
+msgstr "Diēs in ōrdinibus"
+
+#: panel-plugin/weather-config.ui:846
+msgid "_Number of forecast days:"
+msgstr "_Numerus diērum praedictiōnis:"
+
+#: panel-plugin/weather-config.ui:885
+msgid "_Round values"
+msgstr "Rotun_dā valōrēs"
+
+#: panel-plugin/weather-config.ui:907
+msgid "_Appearance"
+msgstr "_Aspectus"
+
+#: panel-plugin/weather-config.ui:927
+msgid "Font and color:"
+msgstr "Typus et color:"
+
+#: panel-plugin/weather-config.ui:971
+msgid ""
+"These are the values that will be shown in the scrollbox. Select a single "
+"value here and click the appropriate button to remove it or move it up and "
+"down in the list."
+msgstr "Hī sunt valōrēs quī in capsā volūbilī ostendentur. Sēlige hīc ūnum valōrem et preme bullam aptam ut eum removeās vel in indice sursum aut deorsum moveās."
+
+#: panel-plugin/weather-config.ui:997
+msgid "Move the selected value up in the list of labels to display."
+msgstr "Move valōrem sēlēctum sursum in indice īnscrīptiōnum ostendendārum."
+
+#: panel-plugin/weather-config.ui:1012
+msgid "Move the selected value down in the list of labels to display."
+msgstr "Move valōrem sēlēctum deorsum in indice īnscrīptiōnum ostendendārum."
+
+#. * TRANSLATORS: The abbreviations in parentheses will be shown in
+#. * the scrollbox together with the values. Keep them in sync with
+#. * those in make_label() in weather.c. Some of them may be
+#. * standardized internationally, like CL, CM, CH, and you might
+#. * read that up somewhere and decide whether you want to use them
+#. * or not. In general, though, you should just try to choose
+#. * letter(s) that make sense and don't use up too much space.
+#: panel-plugin/weather-config.ui:1042 panel-plugin/weather-config.c:92
+msgid "Temperature (T)"
+msgstr "Temperātūra (T)"
+
+#: panel-plugin/weather-config.ui:1043 panel-plugin/weather-config.c:93
+msgid "Barometric pressure (P)"
+msgstr "Pressiō barometrica (P)"
+
+#: panel-plugin/weather-config.ui:1044 panel-plugin/weather-config.c:94
+msgid "Wind speed (WS)"
+msgstr "Velōcitās ventī (WS)"
+
+#: panel-plugin/weather-config.ui:1045 panel-plugin/weather-config.c:95
+msgid "Wind speed - Beaufort scale (WB)"
+msgstr "Velōcitās ventī — scāla Beaufort (WB)"
+
+#: panel-plugin/weather-config.ui:1046 panel-plugin/weather-config.c:96
+msgid "Wind direction (WD)"
+msgstr "Dīrectiō ventī (WD)"
+
+#: panel-plugin/weather-config.ui:1047 panel-plugin/weather-config.c:97
+msgid "Wind direction in degrees (WD)"
+msgstr "Dīrectiō ventī in gradibus (WD)"
+
+#: panel-plugin/weather-config.ui:1048 panel-plugin/weather-config.c:98
+msgid "Humidity (H)"
+msgstr "Hūmiditās (H)"
+
+#: panel-plugin/weather-config.ui:1049 panel-plugin/weather-config.c:99
+msgid "Dew point (D)"
+msgstr "Punctum rōris (D)"
+
+#: panel-plugin/weather-config.ui:1050 panel-plugin/weather-config.c:100
+msgid "Apparent temperature (A)"
+msgstr "Temperātūra percepta (A)"
+
+#: panel-plugin/weather-config.ui:1051 panel-plugin/weather-config.c:101
+msgid "Low clouds (CL)"
+msgstr "Humilēs nūbēs (CL)"
+
+#: panel-plugin/weather-config.ui:1052 panel-plugin/weather-config.c:102
+msgid "Middle clouds (CM)"
+msgstr "Mediae nūbēs (CM)"
+
+#: panel-plugin/weather-config.ui:1053 panel-plugin/weather-config.c:103
+msgid "High clouds (CH)"
+msgstr "Altae nūbēs (CH)"
+
+#: panel-plugin/weather-config.ui:1054 panel-plugin/weather-config.c:104
+msgid "Cloudiness (C)"
+msgstr "Nūbilitās (C)"
+
+#: panel-plugin/weather-config.ui:1055 panel-plugin/weather-config.c:105
+msgid "Fog (F)"
+msgstr "Nebula (F)"
+
+#: panel-plugin/weather-config.ui:1056 panel-plugin/weather-config.c:106
+msgid "Precipitation (R)"
+msgstr "Praecipitātiō (R)"
+
+#: panel-plugin/weather-config.ui:1070
+msgid ""
+"Add the selected value to the labels that should be displayed in the "
+"scrollbox."
+msgstr "Adde valōrem sēlēctum ad indicem īnscrīptiōnum quae in capsā volūbilī ostendendae sunt."
+
+#: panel-plugin/weather-config.ui:1085
+msgid ""
+"Select a value in the list of labels to display and click this button to "
+"remove it."
+msgstr "Sēlige valōrem in indice īnscrīptiōnum ostendendārum et hanc bullam preme ut eum removeās."
+
+#: panel-plugin/weather-config.ui:1115
+msgid "Li_nes:"
+msgstr "Lī_neae:"
+
+#: panel-plugin/weather-config.ui:1128
+msgid ""
+"Decide how many values should be shown at once in the scrollbox. You can "
+"choose a smaller font or enlarge the panel to make more lines fit."
+msgstr "Cōnstitue quot valōrēs simul in capsā volūbilī ostendantur. Typum minōrem sēligere potes vel tabulam amplificāre ut plūrēs līneae capiantur."
+
+#: panel-plugin/weather-config.ui:1143
+msgid ""
+"Hide the scrollbox to save valuable space on the panel. Most interesting "
+"information is also provided in the tooltip - provided you choose an "
+"appropriate tooltip style - that is shown when hovering over the icon."
+msgstr "Capsam volūbilem cēlā ut spatium pretiōsum in tabulā servēs. Plūrima dāta ūtilia etiam in suggestū ostenduntur, sī fōrmam aptam suggestūs sēlēxistī, cum cursōrem suprā īcōnem tenēs."
+
+#: panel-plugin/weather-config.ui:1156
+msgid "<b>Show scrollbox</b>"
+msgstr "<b>Ostende capsam volūbilem</b>"
+
+#: panel-plugin/weather-config.ui:1173 panel-plugin/weather-config.c:1194
+msgid "Select _font"
+msgstr "Sēlige _typum"
+
+#: panel-plugin/weather-config.ui:1177
+msgid ""
+"Choose a font you like and set it to a smaller or larger size. Middle-click "
+"on the button to unset the font and use your theme's default."
+msgstr "Typum quem māvīs sēlige et magnitūdinem eius minue vel auge. Bullam mediō muris malleolō preme ut typum sēlēctum tollās et typō suētō thematis tuī ūtāris."
+
+#: panel-plugin/weather-config.ui:1193
+msgid ""
+"There may be problems with some themes that cause the scrollbox text to be "
+"hardly readable. If this is the case or you simply want it to appear in "
+"another color, then you can change it using this button. Middle-click on the"
+" button to unset the scrollbox text color."
+msgstr "Quaedam themata efficiunt ut textus capsae volūbilis vix legī possit. Sī hoc accidit, vel sī alium colōrem māvīs, colōrem hāc bullā mūtāre potes. Bullam mediō muris malleolō preme ut colōrem textūs capsae volūbilis quem sēlēxistī tollās."
+
+#: panel-plugin/weather-config.ui:1214
+msgid "Animate transitions between labels"
+msgstr "Animā trānsitiōnēs inter īnscrīptiōnēs"
+
+#: panel-plugin/weather-config.ui:1226
+msgid ""
+"Scroll the current displayed value(s) out and the new value(s) in instead of"
+" simply changing them. Uncheck this option if you find the animation too "
+"distracting."
+msgstr "Valōrēs iam ostēnsōs ē capsā volvī sine et novōs in eam volvī, nōn tantum mūtārī. Hanc optiōnem dēsēlige sī haec animātiō tē nimis distrahit."
+
+#: panel-plugin/weather-config.ui:1244
+msgid "_Scrollbox"
+msgstr "Capsa _volūbilis"
+
+#. TRANSLATORS: Keep in sync with labeloptions in weather-config.c
+#: panel-plugin/weather.c:141
+msgid "T"
+msgstr "T"
+
+#: panel-plugin/weather.c:144
+msgid "P"
+msgstr "P"
+
+#: panel-plugin/weather.c:147
+msgid "WS"
+msgstr "WS"
+
+#: panel-plugin/weather.c:150
+msgid "WB"
+msgstr "WB"
+
+#: panel-plugin/weather.c:153 panel-plugin/weather.c:156
+msgid "WD"
+msgstr "WD"
+
+#: panel-plugin/weather.c:159
+msgid "H"
+msgstr "H"
+
+#: panel-plugin/weather.c:162
+msgid "D"
+msgstr "D"
+
+#: panel-plugin/weather.c:165
+msgid "A"
+msgstr "A"
+
+#: panel-plugin/weather.c:168
+msgid "CL"
+msgstr "CL"
+
+#: panel-plugin/weather.c:171
+msgid "CM"
+msgstr "CM"
+
+#: panel-plugin/weather.c:174
+msgid "CH"
+msgstr "CH"
+
+#: panel-plugin/weather.c:177
+msgid "C"
+msgstr "C"
+
+#: panel-plugin/weather.c:180
+msgid "F"
+msgstr "F"
+
+#: panel-plugin/weather.c:183
+msgid "R"
+msgstr "R"
+
+#: panel-plugin/weather.c:366 panel-plugin/weather.c:368
+msgid "No Data"
+msgstr "Nūlla dāta"
+
+#: panel-plugin/weather.c:1952
+msgid "Short-term forecast data unavailable."
+msgstr "Dāta praedictiōnis brevis temporis nōn praestō sunt."
+
+#: panel-plugin/weather.c:1965
+msgid "The sun never sets today."
+msgstr "Hodiē sōl numquam occidit."
+
+#: panel-plugin/weather.c:1967
+msgid "The sun never rises today."
+msgstr "Hodiē sōl numquam oritur."
+
+#: panel-plugin/weather.c:1973
+#, c-format
+msgid "The sun never rises and sets at %s."
+msgstr "Sōl numquam oritur et horā %s occidit."
+
+#: panel-plugin/weather.c:1980
+#, c-format
+msgid "The sun rises at %s and never sets."
+msgstr "Sōl horā %s oritur et numquam occidit."
+
+#: panel-plugin/weather.c:1988
+#, c-format
+msgid "The sun rises at %s and sets at %s."
+msgstr "Sōl horā %s oritur et horā %s occidit."
+
+#. * TRANSLATORS: This is the simple tooltip. For a bigger challenge,
+#. * look at the verbose tooltip style further below ;-)
+#: panel-plugin/weather.c:2016
+#, c-format
+msgid ""
+"<b><span size=\"large\">%s</span></b> <span size=\"medium\">(%s)</span>\n"
+"<b><span size=\"large\">%s</span></b>\n"
+"\n"
+"<b>Temperature:</b> %s\n"
+"<b>Wind:</b> %s from %s\n"
+"<b>Pressure:</b> %s\n"
+"<b>Humidity:</b> %s\n"
+msgstr "<b><span size=\"large\">%s</span></b> <span size=\"medium\">(%s)</span>\n<b><span size=\"large\">%s</span></b>\n\n<b>Temperātūra:</b> %s\n<b>Ventus:</b> %s ex %s\n<b>Pressiō:</b> %s\n<b>Hūmiditās:</b> %s\n"
+
+#. * TRANSLATORS: Re-arrange and align at will, optionally using
+#. * abbreviations for labels if desired or necessary. Just take
+#. * into account the possible size constraints, the centered
+#. * vertical alignment of the icon - which unfortunately cannot
+#. * be changed easily - and try to make it compact and look
+#. * good! The missing space after "%son the ..." is intentional,
+#. * it is included in the %s.
+#: panel-plugin/weather.c:2040
+#, c-format
+msgid ""
+"<b><span size=\"large\">%s</span></b> <span size=\"medium\">(%s)</span>\n"
+"<b><span size=\"large\">%s</span></b>\n"
+"<span size=\"smaller\">from %s to %s, with %s of precipitation</span>\n"
+"\n"
+"<b>Temperature:</b> %s\t\t<span size=\"smaller\">(values at %s)</span>\n"
+"<b>Wind:</b> %s (%son the Beaufort scale) from %s(%s)\n"
+"<b>Pressure:</b> %s    <b>Humidity:</b> %s\n"
+"<b>Fog:</b> %s    <b>Cloudiness:</b> %s\n"
+"\n"
+"<span size=\"smaller\">%s</span>"
+msgstr "<b><span size=\"large\">%s</span></b> <span size=\"medium\">(%s)</span>\n<b><span size=\"large\">%s</span></b>\n<span size=\"smaller\">ā %s ad %s, cum %s praecipitātiōnis</span>\n\n<b>Temperātūra:</b> %s\t\t<span size=\"smaller\">(valōrēs ad horam %s)</span>\n<b>Ventus:</b> %s (%s in scālā Beaufort) ex %s(%s)\n<b>Pressiō:</b> %s    <b>Hūmiditās:</b> %s\n<b>Nebula:</b> %s    <b>Nūbilitās:</b> %s\n\n<span size=\"smaller\">%s</span>"
+
+#: panel-plugin/weather.c:2094
+msgid "Cannot update weather data"
+msgstr "Dāta meteorologica renovārī nōn possunt"
+
+#. add refresh button to right click menu, for people who missed
+#. the middle mouse click feature
+#: panel-plugin/weather.c:2275
+msgid "Re_fresh"
+msgstr "Re_novā"
+
+#: panel-plugin/weather.c:2287
+msgid "Update location from phone:"
+msgstr "Renovā locum ex telephōnō:"
+
+#: panel-plugin/weather.c:2449
+msgid "Show weather conditions and forecasts"
+msgstr "Ostende condiciōnēs tempestātis et praedictiōnēs"
+
+#: panel-plugin/weather-config.c:231 panel-plugin/weather-config.c:397
+#: panel-plugin/weather-config.c:566
+msgid "Unset"
+msgstr "Nōn cōnstitūtum"
+
+#: panel-plugin/weather-config.c:407
+msgid "Detecting..."
+msgstr "Invenīre cōnātur..."
+
+#: panel-plugin/weather-config.c:468
+msgid "meters"
+msgstr "metra"
+
+#: panel-plugin/weather-config.c:607
+msgid ""
+"Named after the astronomer Anders Celsius who invented the original scale in 1742, the Celsius scale is an international standard unit and nowadays defined using the Kelvin scale. 0 °C is equivalent to 273.15 K and 1 °C difference in temperature is exactly the same difference as 1 K. It is defined with the melting point of water being roughly at 0 °C and its boiling point at 100 °C at one standard atmosphere (1 atm = 1013.5 hPa). Until 1948, the unit was known as <i>centigrade</i> - from Latin <i>centum</i> (100) and <i>gradus</i> (steps).\n"
+"In meteorology and everyday life the Celsius scale is very convenient for expressing temperatures because its numbers can be an easy indicator for the formation of black ice and snow."
+msgstr "Scāla Celsius ā rērum caelestium perītō Anders Celsius nōmen habet, quī scālam prīmō annō 1742 invēnit. Haec scāla est ūnitās inter nātiōnēs probāta et hodiē per scālam Kelvin dēfīnītur. 0 °C idem est ac 273.15 K, et differentia temperātūrae 1 °C prōrsus eadem est ac differentia 1 K. Aqua ferē ad 0 °C liquēscit et ad 100 °C fervet sub ūnā atmosphaerā solitā (1 atm = 1013.5 hPa). Ūsque ad annum 1948 ūnitās <i>centigrade</i> appellābātur, ā vocābulīs Latīnīs <i>centum</i> (100) et <i>gradūs</i>.\nIn meteorologiā et vītā cotīdiānā scāla Celsius ad temperātūrās indicandās valdē apta est, quod numerī eius facile indicāre possunt num glaciēs tenuis in viīs aut nix formētur."
+
+#: panel-plugin/weather-config.c:623
+msgid ""
+"The current Fahrenheit temperature scale is based on one proposed in 1724 by the physicist Daniel Gabriel Fahrenheit. 0 °F was the freezing point of brine on the original scale at standard atmospheric pressure, which was the lowest temperature achievable with this mixture of ice, salt and ammonium chloride. The melting point of water is at 32 °F and its boiling point at 212 °F. The Fahrenheit and Celsius scales intersect at -40 degrees. Even in cold winters, the temperatures usually do not fall into negative ranges on the Fahrenheit scale.\n"
+"With its inventor being a member of the Royal Society in London and having a high reputation, the Fahrenheit scale enjoyed great popularity in many English-speaking countries, but was replaced by the Celsius scale in most of these countries during the metrification process in the mid to late 20th century."
+msgstr "Scāla temperātūrae Fahrenheit quā nunc ūtimur ex eā orta est quam physicus Daniel Gabriel Fahrenheit annō 1724 prōposuit. In scālā prīmā 0 °F erat punctum congelātiōnis aquae salsae sub pressiōne atmosphaericā solitā; haec erat temperātūra īnfima quam mixtūrā glaciēī, salis et chlōrīdī ammōniī efficere licēbat. Aqua ad 32 °F liquēscit et ad 212 °F fervet. Scālae Fahrenheit et Celsius ad -40 gradūs congruunt. Etiam hiemibus frīgidīs temperātūrae in scālā Fahrenheit plērumque infra zerum nōn cadunt.\nQuia inventor eius sodālis Royal Society Londīniī erat et magnā auctōritāte fruēbātur, scāla Fahrenheit apud multās nātiōnēs Anglicē loquentēs grāta fuit. Sed in plērīsque eārum scāla Celsius ei successit, cum mēnsūrae metricae mediō et exeunte saeculō XX adhibērī coeptae sunt."
+
+#: panel-plugin/weather-config.c:666
+msgid ""
+"The pascal, named after mathematician, physicist and philosopher Blaise "
+"Pascal, is a SI derived unit and a measure of force per unit area, defined "
+"as one newton per square meter. One standard atmosphere (atm) is 1013.25 "
+"hPa."
+msgstr "Pascal ā nōmine Blaise Pascal, mathematicī, physicī et philosophī, appellātur. Est ūnitās ex aliīs ūnitātibus Systēmatis Internātiōnālis (SI) ducta, atque vīm prō ūnitāte superficiei mētītur: ūnum newton per metrum quadrātum. Ūna atmosphaera solita (atm) est 1013.25 hPa."
+
+#: panel-plugin/weather-config.c:673
+msgid ""
+"Inches of mercury is still widely used for barometric pressure in weather "
+"reports, refrigeration and aviation in the United States, but seldom used "
+"elsewhere. It is defined as the pressure exerted by a 1 inch circular column"
+" of mercury of 1 inch in height at 32 °F (0 °C) at the standard acceleration"
+" of gravity."
+msgstr "Unciae hydrargyrī adhūc in Civītātibus Foederātīs Americae ad pressiōnem barometricam in nūntiīs meteorologicīs, in refrigerātiōne et in nāvigātiōne aēriā saepe adhibentur, sed aliās rārō. Haec ūnitās dēfīnītur ut pressiō quam columna hydrargyrī rotunda, 1 unciam lāta et 1 unciam alta, ad 32 °F (0 °C) sub accelerātiōne gravitātis solitā efficit."
+
+#: panel-plugin/weather-config.c:681
+msgid ""
+"The pound per square inch is a unit of pressure based on avoirdupois units "
+"(a system of weights based on a pound of 16 ounces) and defined as the "
+"pressure resulting from a force of one pound-force applied to an area of one"
+" square inch. It is used in the United States and to varying degrees in "
+"everyday life in Canada, the United Kingdom and maybe some former British "
+"Colonies."
+msgstr "Libra per unciam quadrātam est ūnitās pressiōnis quae mēnsūrīs ponderis avoirdupois (systēmate in quō libra 16 unciās habet) nītitur. Dēfīnītur ut pressiō orta ex vī ūnīus librae in superficiē ūnīus unciae quadrātae adhibitā. Adhibētur in Civītātibus Foederātīs Americae atque variīs modīs in vītā cotīdiānā in Canādā, in Rēgnō Ūnītō ac fortasse in quibusdam colōniīs ōlim Britannicīs."
+
+#: panel-plugin/weather-config.c:690
+msgid ""
+"The torr unit was named after the physicist and mathematician Evangelista "
+"Torricelli who discovered the principle of the barometer in 1644 and "
+"demonstrated the first mercury barometer to the general public. A pressure "
+"of 1 torr is approximately equal to one millimeter of mercury, and one "
+"standard atmosphere (atm) equals 760 Torr."
+msgstr "Ūnitās torr nōmen habet ā physicō et mathematicō Evangelista Torricelli, quī prīncipium barometrī annō 1644 invēnit et prīmum barometrum hydrargyrī populō ostendit. Pressiō 1 torr ferē aequālis est pressiōnī 1 millimetrī hydrargyrī; ūna atmosphaera solita (atm) 760 Torr aequat."
+
+#: panel-plugin/weather-config.c:724
+msgid "Wind speeds in TV or in the news are often provided in km/h."
+msgstr "Velōcitātēs ventī in televisiōne vel in nūntiīs saepe in km/h indicantur."
+
+#: panel-plugin/weather-config.c:728
+msgid ""
+"Miles per hour is an imperial unit of speed expressing the number of statute"
+" miles covered in one hour."
+msgstr "Mīlia passuum per hōram sunt ūnitās velōcitātis systēmatis Britannicī quae indicat quot mīlia passuum lēgālia ūnā hōrā peracta sint."
+
+#: panel-plugin/weather-config.c:732
+msgid ""
+"Meter per second is <i>the</i> unit typically used by meteorologists to "
+"denote wind speeds."
+msgstr "Metrum per secundum est ūnitās <i>praecipua</i> quā meteorologī plērumque velōcitātēs ventī indicant."
+
+#: panel-plugin/weather-config.c:736
+msgid ""
+"The foot per second (pl. feet per second) in the imperial unit system is the"
+" counterpart to the meter per second in the International System of Units."
+msgstr "Pēs per secundum (plūrāliter pedēs per secundum) in systēmate mēnsūrārum Britannicō respondet metrō per secundum in Systēmate Internātiōnālī Ūnitātum."
+
+#: panel-plugin/weather-config.c:741
+msgid ""
+"The knot is a unit of speed equal to one international nautical mile (1.852 "
+"km) per hour, or approximately 1.151 mph, and sees worldwide use in "
+"meteorology and in maritime and air navigation. A vessel travelling at 1 "
+"knot along a meridian travels one minute of geographic latitude in one hour."
+msgstr "Nōdus est ūnitās velōcitātis aequālis ūnī mīliāriō nauticō internātiōnālī (1.852 km) per hōram, vel ferē 1.151 mph. Ubīque terrārum in meteorologiā et nāvigātiōne maritimā atque aēriā adhibētur. Nāvis quae 1 nōdō secundum merīdiānum iter facit ūnum minūtum lātitūdinis geōgraphicae ūnā hōrā percurrit."
+
+#: panel-plugin/weather-config.c:774
+msgid ""
+"1 millimeter is one thousandth of a meter - the fundamental unit of length "
+"in the International System of Units -, or approximately 0.04 inches."
+msgstr "1 millimetrum est mīllēsima pars metrī, ūnitātis longitūdinis prīncipālis in Systēmate Internātiōnālī Ūnitātum, vel ferē 0.04 unciae."
+
+#: panel-plugin/weather-config.c:779
+msgid ""
+"The English word <i>inch</i> comes from Latin <i>uncia</i> meaning <i>one-"
+"twelfth part</i> (in this case, one twelfth of a foot). In the past, there "
+"have been many different standards of the inch with varying sizes of "
+"measure, but the current internationally accepted value is exactly 25.4 "
+"millimeters."
+msgstr "Vocābulum Anglicum <i>inch</i> ex Latīnō <i>uncia</i> ortum est, quod <i>duodecimam partem</i> significat (hīc duodecimam partem pedis). Ōlim variae ūnitātēs unciae cum variīs magnitūdinibus adhibitae sunt, sed valor nunc inter nātiōnēs acceptus est exāctē 25.4 millimetra."
+
+#: panel-plugin/weather-config.c:812
+msgid ""
+"The meter is the fundamental unit of length in the International System of "
+"Units. Originally intended to be one ten-millionth of the distance from the "
+"Earth's equator to the North Pole at sea level, its definition has been "
+"periodically refined to reflect growing knowledge of metrology (the science "
+"of measurement)."
+msgstr "Metrum est ūnitās longitūdinis prīncipālis in Systēmate Internātiōnālī Ūnitātum. Prīmum dēfīnīrī dēbēbat ut ūna pars ex 10,000,000 partibus distantiae ab aequātōre Terrae ad polum septentriōnālem secundum maris librāmentum. Dēfīnītiō eius subinde emendāta est ut plūrem scientiam metrologiae (scientiae mēnsūrārum) exprimeret."
+
+#: panel-plugin/weather-config.c:820
+msgid ""
+"A foot (plural feet) is a unit of length defined as being 0.3048 m exactly "
+"and used in the imperial system of units and United States customary units. "
+"It is subdivided into 12 inches. The measurement of altitude in the aviation"
+" industry is one of the few areas where the foot is widely used outside the "
+"English-speaking world."
+msgstr "Pēs (plūrāliter pedēs) est ūnitās longitūdinis quae exāctē 0.3048 m aequat, in systēmate mēnsūrārum Britannicō atque in ūnitātibus suētīs Civītātum Foederātārum Americae adhibita. In 12 unciās dīviditur. Altitūdō in nāvigātiōne aēriā est ūna ex paucīs rēbus in quibus pedēs etiam extrā nātiōnēs Anglicē loquentēs saepe adhibentur."
+
+#. * TRANSLATORS: The Summer Simmer Index is similar to the heat
+#. * index, but usually used at night because of its better accuracy
+#. * at that time.
+#: panel-plugin/weather-config.c:859
+msgid ""
+"Used in North America, wind chill will be reported for low temperatures and "
+"heat index for higher ones. At night, heat index will be replaced by the "
+"Summer Simmer Index. For wind chill, wind speeds need to be above 3.0 mph "
+"(4.828 km/h) and air temperature below 50.0 °F (10.0 °C). For heat index, "
+"air temperature needs to be above 80 °F (26.7 °C) - or above 71.6 °F (22 °C)"
+" at night - and relative humidity at least 40%. If these conditions are not "
+"met, the air temperature will be shown."
+msgstr "In Americā septentriōnālī haec ratiō adhibētur: frīgus ventī in temperātūrīs īnferiōribus, index calōris in superiōribus ostenditur. Noctū index calōris ab indice Summer Simmer Index substituētur. Ut frīgus ventī indicētur, velōcitās ventī maior quam 3.0 mph (4.828 km/h) et temperātūra āeris minor quam 50.0 °F (10.0 °C) esse dēbet. Ut index calōris indicētur, temperātūra āeris maior quam 80 °F (26.7 °C), vel noctū maior quam 71.6 °F (22 °C), et hūmiditās relātīva saltem 40% esse dēbet. Sī hae condiciōnēs nōn adsunt, temperātūra āeris ostendētur."
+
+#: panel-plugin/weather-config.c:870
+msgid ""
+"The Canadian counterpart to the US windchill/heat index, with the wind chill"
+" being similar to the previous model but with slightly different "
+"constraints. Instead of the heat index <i>humidex</i> will be used. For wind"
+" chill to become effective, wind speeds need to be above 2.0 km/h (1.24 mph)"
+" and air temperature below or equal to 0 °C (32 °F). For humidex, air "
+"temperature needs to be at least 20.0 °C (68 °F), with a dewpoint greater "
+"than 0 °C (32 °F). If these conditions are not met, the air temperature will"
+" be shown."
+msgstr "Haec est ratiō Canadēnsis quae frīgorī ventī et indicī calōris Civītātum Foederātārum respondet: frīgus ventī similī modō calculātur ac in ratiōne priōre, sed condiciōnibus paulō aliīs. Prō indice calōris <i>humidex</i> adhibēbitur. Ut frīgus ventī indicētur, velōcitās ventī maior quam 2.0 km/h (1.24 mph) et temperātūra āeris minor quam vel aequālis 0 °C (32 °F) esse dēbet. Ad humidex indicandum temperātūra āeris saltem 20.0 °C (68 °F) esse dēbet, punctō rōris maiōre quam 0 °C (32 °F). Sī hae condiciōnēs nōn adsunt, temperātūra āeris ostendētur."
+
+#: panel-plugin/weather-config.c:882
+msgid ""
+"This is the model used by the Australian Bureau of Meteorology, especially "
+"adapted for the climate of this continent. Possibly used in Central Europe "
+"and parts of other continents too, but then windchill and similar values had"
+" never gained that much popularity there as in the US or Canada, so "
+"information about its usage is scarce or uncertain. It depends on air "
+"temperature, wind speed and humidity and can be used for lower and higher "
+"temperatures alike."
+msgstr "Haec est ratiō quam Australian Bureau of Meteorology adhibet, caelō huius continentis praecipuē accommodāta. Fortasse etiam in Eurōpā mediā et in partibus aliārum continentium adhibētur. Sed illīc frīgus ventī et similia numquam tam saepe adhibita sunt quam in Civītātibus Foederātīs vel in Canādā, itaque īnfōrmātiōnēs dē ūsū eius paucae aut incertae sunt. Ex temperātūrā āeris, velōcitāte ventī et hūmiditāte pendet atque ad temperātūrās īnferiōrēs et superiōrēs adhibērī potest."
+
+#: panel-plugin/weather-config.c:893
+msgid ""
+"Improvements by Robert G. Quayle and Robert G. Steadman applied in 1998 to "
+"earlier experiments/developments by Steadman. This model only depends on "
+"wind speed and temperature, not on relative humidity and can be used for "
+"both heat and cold stress."
+msgstr "Emendātiōnēs ā Robert G. Quayle et Robert G. Steadman annō 1998 ad experimenta et ratiōnēs priōrēs Steadman applicātae sunt. Haec ratiō tantum ex velōcitāte ventī et temperātūrā pendet, nōn ex hūmiditāte relātīvā; et vim calōris et vim frīgoris aestimāre potest."
+
+#: panel-plugin/weather-config.c:954
+msgid "Choose an icon theme."
+msgstr "Sēlige thema īcōnum."
+
+#: panel-plugin/weather-config.c:959
+#, c-format
+msgid ""
+"<b>Directory:</b> %s\n"
+"\n"
+"<b>Author:</b> %s\n"
+"\n"
+"<b>Description:</b> %s\n"
+"\n"
+"<b>License:</b> %s"
+msgstr "<b>Directorium:</b> %s\n\n<b>Auctor:</b> %s\n\n<b>Dēscrīptiō:</b> %s\n\n<b>Licentia:</b> %s"
+
+#: panel-plugin/weather-config.c:1046
+msgid ""
+"A more calendar-like view, with the days in columns and the daytimes "
+"(morning, afternoon, evening, night) in rows."
+msgstr "Aspectus calendāriō similior, cum diēs in columnīs et partēs diēī (māne, post merīdiem, vesper, nox) in ōrdinibus ostendantur."
+
+#: panel-plugin/weather-config.c:1050
+msgid ""
+"Shows the forecasts in a table with the daytimes (morning, afternoon, "
+"evening, night) in columns and the days in rows."
+msgstr "Praedictiōnēs in tabulā ostendit, cum partēs diēī (māne, post merīdiem, vesper, nox) in columnīs et diēs in ōrdinibus ostendantur."
+
+#: panel-plugin/weather-config.c:1137
+#, c-format
+msgid ""
+"Met.no provides forecast data for up to %d days in the future. Choose how "
+"many days will be shown in the forecast tab in the summary window. On slower"
+" computers, a lower number might help against lags when opening the window. "
+"Note however that usually forecasts for more than three days in the future "
+"are unreliable at best ;-)"
+msgstr "Met.no dāta praedictiōnum in futūrō ad %d diēs praebet. Sēlige quot diēs in lingulā praedictiōnis fenestrae summāriī ostendantur. In computātrīs tardiōribus minor numerus morās aperiendae fenestrae minuere potest. Mementō tamen praedictiōnēs ultrā trēs diēs plērumque parum certās esse ;-)"
+
+#: panel-plugin/weather-config.c:1211
+msgid "Select font"
+msgstr "Sēlige typum"
+
+#. TRANSLATORS: Fallback value, usually never shown.
+#: panel-plugin/weather-config.c:1325
+msgid ""
+"Choose the value to add to the list below. Values can be added more than "
+"once."
+msgstr "Sēlige valōrem ad indicem īnferiōrem addendum. Eundem valōrem plūriēs addere potes."
+
+#: panel-plugin/weather-config.c:1334
+msgid ""
+"Air temperature, sometimes referred to as dry-bulb temperature. Measured by "
+"a thermometer that is freely exposed to the air, yet shielded from radiation"
+" and moisture."
+msgstr "Temperātūra āeris, interdum temperātūra thermometrī siccī appellāta. Thermometrō mētītur quod āerī līberē patet, sed ā radiātiōne et hūmiditāte prōtegitur."
+
+#: panel-plugin/weather-config.c:1340
+msgid ""
+"The weight of the air that makes up the atmosphere exerts a pressure on the "
+"surface of the Earth, which is known as atmospheric pressure. To make it "
+"easier to compare the value to other values for locations with different "
+"altitudes, atmospheric pressure is adjusted to the equivalent sea-level "
+"pressure and called barometric pressure. Rising barometric pressures "
+"generally indicate an improvement in weather conditions, while falling "
+"pressures mean deterioration."
+msgstr "Pondus āeris ex quō atmosphaera cōnstat superficiem Terrae premit. Haec pressiō atmosphaerica appellātur. Ut facilius valōrēs locōrum diversārum altitūdinum comparārī possint, pressiō atmosphaerica ad pressiōnem aequālem apud maris librāmentum redūcitur et pressiō barometrica appellātur. Pressiō barometrica crescēns plērumque tempestātem meliōrem indicat, dēcrēscēns deteriōrem."
+
+#: panel-plugin/weather-config.c:1351
+msgid ""
+"Nowadays wind speed/velocity is measured using an anemometer (Greek "
+"<i>anemos</i>, meaning <i>wind</i>) in 10 m (33 ft) height. Anemometers "
+"usually measure either wind speed or pressure, but will provide both values "
+"as they are closely related to and can be deduced from each other."
+msgstr "Hodiē velōcitās ventī anemometrō (Graecē <i>anemos</i>, quod <i>ventum</i> significat) altitūdine 10 m (33 ft) mētītur. Anemometra plērumque vel velōcitātem ventī vel pressiōnem mētiuntur, sed utrumque valōrem praebent, quod alter ex alterō dēdūcī potest."
+
+#: panel-plugin/weather-config.c:1359
+msgid ""
+"Invented by Sir Francis Beaufort in 1805, this empirical scale on wind speed"
+" is based on people's observations of specific land or sea conditions, "
+"denoting these conditions with numbers from 0 (calm) to 12 (hurricane)."
+msgstr "Haec scāla velōcitātis ventī, ā Sir Francis Beaufort annō 1805 inventa, ex observātiōnibus hominum dē certīs condiciōnibus in terrā vel marī orta est. Eās condiciōnēs numerīs ā 0 (tranquillitās) ad 12 (typhōn) indicat."
+
+#: panel-plugin/weather-config.c:1365
+msgid ""
+"This gives the cardinal direction (North, East, South, West) the wind is "
+"coming from."
+msgstr "Haec partem caelī (septentriōnēs, oriēns, merīdiēs, occidēns) indicat unde ventus venit."
+
+#: panel-plugin/weather-config.c:1369
+msgid ""
+"This gives the direction the wind is coming from in azimuth degrees (North ="
+" 0°, East = 90°, South = 180° and West = 270°)."
+msgstr "Haec dīrectiōnem unde ventus venit in gradibus azimutī indicat (septentriōnēs = 0°, oriēns = 90°, merīdiēs = 180° et occidēns = 270°)."
+
+#: panel-plugin/weather-config.c:1374
+msgid ""
+"Humidity is defined as the amount of water vapor in the air and increases "
+"the possibility of precipitation, fog and dew. While absolute humidity is "
+"the water content of air, relative humidity gives (in %) the current "
+"absolute humidity relative to the maximum for that air temperature and "
+"pressure."
+msgstr "Hūmiditās est quantitās vapōris aquae in āere, quae maiōrem facultātem praecipitātiōnis, nebulae et rōris parit. Hūmiditās absolūta quantitātem aquae in āere indicat; hūmiditās relātīva (in %) indicat quanta sit hūmiditās absolūta praesēns respectū maximae ad eandem temperātūram et pressiōnem āeris."
+
+#: panel-plugin/weather-config.c:1382
+msgid ""
+"This is the temperature to which air must be cooled to reach 100% relative humidity, given no change in water content. Reaching the dew point halts the cooling process, as condensation occurs which releases heat into the air. A high dew point increases the possibility of rain and severe thunderstorms. The dew point allows the prediction of dew, frost, fog and minimum overnight temperature, and has influence on the comfort level one experiences.\n"
+"\n"
+"<b>Note:</b> This is a calculated value not provided by met.no."
+msgstr "Haec est temperātūra ad quam āēr refrigerārī dēbet ut hūmiditās relātīva 100% fiat, sī quantitās aquae nōn mūtātur. Ubi punctum rōris attingitur, refrigerātiō sistitur, quod vapor in aquam redūcitur atque calōrem in āerem ēmittit. Punctum rōris altum maiōrem facultātem pluviae et tempestātum cum gravibus tonitribus parit. Ex punctō rōris rōs, pruīna, nebula et temperātūra īnfima noctis praedīcī possunt; afficit etiam quam commode homō sē habeat.\n\n<b>Nota:</b> Hic valor calculātur, nōn ā met.no praebētur."
+
+#: panel-plugin/weather-config.c:1394
+msgid ""
+"Also known as <i>felt temperature</i>, <i>effective temperature</i>, or what some weather providers declare as <i>feels like</i>. Human temperature sensation is not only based on air temperature, but also on heat flow, physical activity and individual condition. While being a highly subjective value, apparent temperature can actually be useful for warning about extreme conditions (cold, heat).\n"
+"\n"
+"<b>Note:</b> This is a calculated value not provided by met.no. You should use a calculation model appropriate for your local climate and personal preferences on the units page."
+msgstr "Etiam <i>temperātūra sēnsa</i>, <i>temperātūra effectīva</i> appellātur, vel, ut quīdam datōrēs meteorologicī scrībunt, <i>ut sentītur</i>. Sēnsus temperātūrae apud hominēs nōn ex sōlā temperātūrā āeris, sed etiam ex trānsitū calōris, exercitātiōne corporis et condiciōne singulōrum pendet. Quamquam valor valdē subiectīvus est, temperātūra percepta tamen ūtilis esse potest ad monendum dē condiciōnibus extrēmīs (frīgore, calōre).\n\n<b>Nota:</b> Hic valor calculātur, nōn ā met.no praebētur. In pāginā ūnitātum ratiōnem calculandī sēligere dēbēs quae caelō locī tuī et optiōnibus tuīs apta sit."
+
+#: panel-plugin/weather-config.c:1408
+msgid ""
+"This gives the low-level cloud cover in percent. According to WMO "
+"definition, low-level clouds can be found at altitudes below 4,000 m (13,000"
+" ft), or 5,000 m (16,000 ft) at the equator, though their basis often lie "
+"below 2,000 m (6,500 ft). They are mainly composed of water droplets or ice "
+"particles and snow, when temperatures are cold enough."
+msgstr "Haec indicat quot centēsimae caelī partēs nūbibus humilibus operiantur. Secundum dēfīnītiōnem WMO, nūbēs humilēs invenīrī possunt infrā altitūdinem 4,000 m (13,000 ft), vel 5,000 m (16,000 ft) ad aequātōrem, quamquam pars eārum īnfima saepe infrā 2,000 m (6,500 ft) iacet. Maximē ex guttīs aquae vel particulīs glaciēī ac nive cōnstant, cum temperātūrae satis humilēs sunt."
+
+#: panel-plugin/weather-config.c:1416
+msgid ""
+"This specifies the mid-level cloud cover in percent. According to WMO "
+"definition, mid-level clouds form in heights of 4,000-8,000 m (13,000-26,000"
+" ft), or 5,000-10,000 m (16,000-33,000 ft) at the equator. Like their low-"
+"level cousins, they are principally composed of water droplets. When "
+"temperatures get low enough, ice particles can replace the droplets."
+msgstr "Haec indicat quot centēsimae caelī partēs nūbibus mediīs operiantur. Secundum dēfīnītiōnem WMO, nūbēs mediae ad altitūdinēs 4,000-8,000 m (13,000-26,000 ft), vel 5,000-10,000 m (16,000-33,000 ft) ad aequātōrem formantur. Sīcut nūbēs humilēs, maximē ex guttīs aquae cōnstant. Cum temperātūrae satis humilēs sunt, particulae glaciēī in locum guttārum succēdere possunt."
+
+#: panel-plugin/weather-config.c:1425
+msgid ""
+"This reports the high-level cloud cover in percent. According to WMO "
+"definition, high-level clouds can be found in altitudes of 8,000 to 15,000 m"
+" (26,000 to 49,000 ft), or 10,000 m-18,000 m (33,000-59,000 ft) at the "
+"equator, where temperatures are so low that they are mainly composed of ice "
+"crystals. While typically thin and white in appearance, they can be seen in "
+"a magnificent array of colors when the sun is low on the horizon."
+msgstr "Haec indicat quot centēsimae caelī partēs nūbibus altīs operiantur. Secundum dēfīnītiōnem WMO, nūbēs altae invenīrī possunt in altitūdinibus ā 8,000 ad 15,000 m (ā 26,000 ad 49,000 ft), vel 10,000 m-18,000 m (33,000-59,000 ft) ad aequātōrem, ubi temperātūrae tam humilēs sunt ut maximē ex crystallīs glaciēī cōnstent. Quamquam plērumque tenuēs et albae videntur, cum sōl prope horīzontem est, multīs colōribus pulcherrimīs fulgēre possunt."
+
+#: panel-plugin/weather-config.c:1435
+msgid ""
+"Cloudiness, or cloud cover, defines the fraction of the sky obscured by "
+"clouds when observed from a given location. Clouds are both carriers of "
+"precipitation and regulator to the amount of solar radiation that reaches "
+"the surface. While during daytime they reduce the temperature, at night they"
+" have the opposite effect, as water vapor prevents long-wave radiation from "
+"escaping into space. Apart from that, clouds reflect light to space and in "
+"that way contribute to the cooling of the planet."
+msgstr "Nūbilitās indicat quota pars caelī nūbibus obtegātur, cum caelum ex locō certō observātur. Nūbēs et praecipitātiōnem ferunt et quantitātem radiātiōnis sōlāris quae superficiem attingit regunt. Interdiū temperātūram minuunt, noctū autem contrā agunt, quod vapor aquae impedit nē radiātiō undārum longārum in spatium effugiat. Praetereā nūbēs lūcem in spatium reflectunt atque ita ad refrigerātiōnem Terrae cōnferunt."
+
+#: panel-plugin/weather-config.c:1447
+msgid ""
+"Fog is a type of low-lying stratus cloud, with the moisture in it often "
+"generated locally such as from a nearby lake, river, ocean, or simply moist "
+"ground, that forms when the difference between temperature and dew point is "
+"below 2.5 °C (4 °F), usually at a relative humidity of 100%. Fog commonly "
+"produces precipitation in the form of drizzle or very light snow and reduces"
+" visibility to less than 1 km (5/8 statute mile)."
+msgstr "Nebula est genus nūbis strātae humilis. Aqua ex locīs propinquīs, ut lacū, flūmine, ōceanō vel humō hūmidā, saepe orītur. Nebula formātur cum differentia inter temperātūram et punctum rōris minor quam 2.5 °C (4 °F) est, plērumque hūmiditāte relātīvā 100%. Nebula saepe pluviam tenuem vel nivem levissimam gignit atque efficit ut minus quam 1 km (5/8 mīliāriī lēgālis) vidērī possit."
+
+#: panel-plugin/weather-config.c:1458
+msgid ""
+"The amount of rain, drizzle, sleet, hail, snow, graupel and other forms of water falling from the sky over a specific period.\n"
+"\n"
+"The values reported by met.no are those of precipitation in the liquid state - or in other words: of rain -, so if snow is expected (but not sleet), then the amount of snow will be <i>guessed</i> by multiplying the original value by a ratio dependent on the air temperature:\n"
+"\n"
+"<tt><small>                   T &lt; -11.1 °C (12 °F) =&gt; 1:12\n"
+"-11.1 °C (12 °F) &lt; T &lt;  -4.4 °C (24 °F) =&gt; 1:10\n"
+" -4.4 °C (24 °F) &lt; T &lt;  -2.2 °C (28° F) =&gt; 1:7\n"
+" -2.2 °C (28 °F) &lt; T &lt;  -0.6 °C (31 °F) =&gt; 1:5\n"
+" -0.6 °C (31 °F) &lt; T                    =&gt; 1:3\n"
+"\n"
+"</small></tt>Example: If temperature is -5 °C (12 °F), then snow density will be low and a rain to snow ratio of 1:10 will be used for calculation. Assuming the reported value is 5 mm, then the calculated amount of snow precipitation is 50 mm.\n"
+"\n"
+"<b>Note</b>: While air temperature is an important factor in this calculation, there are other influencing factors that the plugin doesn't know about like the type of snow and ground temperature. Because of that, these rules will only lead to rough estimates and may not represent the real amount of snow."
+msgstr "Quantitās pluviae, pluviae tenuis, nivis pluviaeque, grandinis, nivis, grandinis mollis aliārumque formārum aquae quae certō temporis intervāllō ē caelō cadunt.\n\nValōrēs ā met.no praebitī praecipitātiōnis liquidae – id est pluviae – sunt. Sī igitur nix exspectātur (sed nōn nix cum pluviā), quantitās nivis <i>coniectūrā aestimābitur</i> multiplicandō valōrem orīginālem prō ratiōne ex temperātūrā āeris pendentī:\n\n<tt><small>                   T &lt; -11.1 °C (12 °F) =&gt; 1:12\n-11.1 °C (12 °F) &lt; T &lt;  -4.4 °C (24 °F) =&gt; 1:10\n -4.4 °C (24 °F) &lt; T &lt;  -2.2 °C (28° F) =&gt; 1:7\n -2.2 °C (28 °F) &lt; T &lt;  -0.6 °C (31 °F) =&gt; 1:5\n -0.6 °C (31 °F) &lt; T                    =&gt; 1:3\n\n</small></tt>Exemplum: Sī temperātūra -5 °C (12 °F) est, dēnsitās nivis parva erit, et ratiō pluviae ad nivem 1:10 in calculātiōne adhibēbitur. Sī valor praebitus 5 mm est, quantitās nivis calculāta 50 mm est.\n\n<b>Nota</b>: Quamquam temperātūra āeris magnī mōmentī in hāc calculātiōne est, aliae quoque rēs eam afficiunt quās īnsertum ignōrat, ut genus nivis et temperātūra solī. Quam ob rem hae rēgulae tantum aestimātiōnēs ferē praebent neque necesse est ut vēram quantitātem nivis indicent."
+
+#: panel-plugin/weather-config.c:1634
+msgid "Labels to d_isplay"
+msgstr "Īnscrīptiōnēs _ostendendae"
+
+#: panel-plugin/weather-data.c:298
+msgid "North"
+msgstr "Septentriōnēs"
+
+#: panel-plugin/weather-data.c:298
+msgid "N"
+msgstr "S"
+
+#: panel-plugin/weather-data.c:301
+msgid "North-East"
+msgstr "Septentriōnēs-oriēns"
+
+#: panel-plugin/weather-data.c:301
+msgid "NE"
+msgstr "SOr"
+
+#: panel-plugin/weather-data.c:304
+msgid "East"
+msgstr "Oriēns"
+
+#: panel-plugin/weather-data.c:304
+msgid "E"
+msgstr "Or"
+
+#: panel-plugin/weather-data.c:307
+msgid "South-East"
+msgstr "Merīdiēs-oriēns"
+
+#: panel-plugin/weather-data.c:307
+msgid "SE"
+msgstr "MOr"
+
+#: panel-plugin/weather-data.c:310
+msgid "South"
+msgstr "Merīdiēs"
+
+#: panel-plugin/weather-data.c:310
+msgid "S"
+msgstr "M"
+
+#: panel-plugin/weather-data.c:313
+msgid "South-West"
+msgstr "Merīdiēs-occidēns"
+
+#: panel-plugin/weather-data.c:313
+msgid "SW"
+msgstr "MOc"
+
+#: panel-plugin/weather-data.c:316
+msgid "West"
+msgstr "Occidēns"
+
+#: panel-plugin/weather-data.c:316
+msgid "W"
+msgstr "Oc"
+
+#: panel-plugin/weather-data.c:319
+msgid "North-West"
+msgstr "Septentriōnēs-occidēns"
+
+#: panel-plugin/weather-data.c:319
+msgid "NW"
+msgstr "SOc"
+
+#: panel-plugin/weather-data.c:497
+msgid "ft"
+msgstr "ft"
+
+#: panel-plugin/weather-data.c:497
+msgid "m"
+msgstr "m"
+
+#: panel-plugin/weather-data.c:501
+msgid "°F"
+msgstr "°F"
+
+#: panel-plugin/weather-data.c:501
+msgid "°C"
+msgstr "°C"
+
+#: panel-plugin/weather-data.c:505
+msgid "hPa"
+msgstr "hPa"
+
+#: panel-plugin/weather-data.c:507
+msgid "inHg"
+msgstr "inHg"
+
+#: panel-plugin/weather-data.c:509
+msgid "psi"
+msgstr "psi"
+
+#: panel-plugin/weather-data.c:511
+msgid "mmHg"
+msgstr "mmHg"
+
+#: panel-plugin/weather-data.c:517
+msgid "km/h"
+msgstr "km/h"
+
+#: panel-plugin/weather-data.c:519
+msgid "mph"
+msgstr "mph"
+
+#: panel-plugin/weather-data.c:521
+msgid "m/s"
+msgstr "m/s"
+
+#: panel-plugin/weather-data.c:523
+msgid "ft/s"
+msgstr "ft/s"
+
+#: panel-plugin/weather-data.c:525
+msgid "kt"
+msgstr "kt"
+
+#. TRANSLATORS: Percentage sign is used like a unit for
+#. clouds, fog, humidity
+#: panel-plugin/weather-data.c:542
+msgid "%"
+msgstr "%"
+
+#: panel-plugin/weather-data.c:544
+msgid "in"
+msgstr "in"
+
+#: panel-plugin/weather-data.c:544
+msgid "mm"
+msgstr "mm"
+
+#: panel-plugin/weather-search.c:161 panel-plugin/weather-search.c:293
+msgid "Results"
+msgstr "Reperta"
+
+#: panel-plugin/weather-search.c:204
+msgid "Searching..."
+msgstr "Quaerit..."
+
+#: panel-plugin/weather-search.c:237
+msgid "Search location"
+msgstr "Quaere locum"
+
+#: panel-plugin/weather-search.c:242
+msgid "Cancel"
+msgstr "Rescinde"
+
+#: panel-plugin/weather-search.c:245
+msgid "OK"
+msgstr "Satis"
+
+#: panel-plugin/weather-search.c:261
+msgid "Enter a city name or address"
+msgstr "Scrībe nōmen urbis aut īnscrīptiōnem"
+
+#: panel-plugin/weather-search.c:272
+msgid "Search"
+msgstr "Quaere"
+
+#. * TRANSLATORS: Latitude and longitude are known from the
+#. * search results, but not the location name. The user shall
+#. * give the place a name.
+#: panel-plugin/weather-search.c:475
+msgid "Unnamed place"
+msgstr "Locus sine nōmine"
+
+#. * TRANSLATORS: This format string belongs to the macro used for
+#. * printing the "Label: Value Unit" lines on the details tab, e.g.
+#. * "Temperature: 10 °C" or "Latitude: 95.7°".
+#. * The %s stand for:
+#. *   - label
+#. *   - ": " if label is not empty, else empty
+#. *   - value
+#. *   - space if unit is not degree "°" (but this is not °C or °F!)
+#. *   - unit
+#. * Usually, you should leave this unchanged, BUT...
+#. * RTL TRANSLATORS: In case you did not translate the measurement
+#. * unit, use LRM (left-to-right mark) etc. to align it properly with
+#. * its numeric value.
+#: panel-plugin/weather-summary.c:66
+#, c-format
+msgid "\t%s%s%s%s%s\n"
+msgstr "\t%s%s%s%s%s\n"
+
+#: panel-plugin/weather-summary.c:419
+msgid "Coordinates\n"
+msgstr "Coordīnāta\n"
+
+#: panel-plugin/weather-summary.c:420
+msgid "Altitude"
+msgstr "Altitūdō"
+
+#: panel-plugin/weather-summary.c:421
+msgid "Latitude"
+msgstr "Lātitūdō"
+
+#: panel-plugin/weather-summary.c:422
+msgid "Longitude"
+msgstr "Longitūdō"
+
+#. TRANSLATORS: Please use as many \t as appropriate to align the
+#. date/time values as in the original.
+#: panel-plugin/weather-summary.c:426
+msgid ""
+"\n"
+"Downloads\n"
+msgstr "\nReceptiō dātōrum\n"
+
+#: panel-plugin/weather-summary.c:429
+#, c-format
+msgid ""
+"\tWeather data:\n"
+"\tLast:\t%s\n"
+"\tNext:\t%s\n"
+"\tCurrent failed attempts: %d\n"
+"\n"
+msgstr "\tDāta meteorologica:\n\tNovissima:\t%s\n\tProxima:\t%s\n\tCōnātūs adhūc frustrātī: %d\n\n"
+
+#: panel-plugin/weather-summary.c:443
+msgid ""
+"\tMet.no Locationforecast API states that this version\n"
+"\tof the webservice is deprecated, and the plugin needs to be\n"
+"\tadapted to use a newer version, or it will stop working within\n"
+"\ta few months.\n"
+"\tPlease file a bug on https://gitlab.xfce.org/panel-plugins/xfce4-weather-plugin/\n"
+"\tif no one else has done so yet.\n"
+"\n"
+msgstr "\tAPI Met.no Locationforecast nūntiat hanc versiōnem\n\tservitiī interretiālis iam obsolēscere atque īnsertum\n\tad versiōnem recentiōrem accommodandum esse; aliōquīn\n\tintrā paucōs mēnsēs fūnctiōnem dēsinet.\n\tRefer mendum in https://gitlab.xfce.org/panel-plugins/xfce4-weather-plugin/\n\tsī nēmō adhūc id rettulit.\n\n"
+
+#: panel-plugin/weather-summary.c:452
+#, c-format
+msgid ""
+"\tAstronomical data:\n"
+"\tLast:\t%s\n"
+"\tNext:\t%s\n"
+"\tCurrent failed attempts: %d\n"
+msgstr "\tDāta astronomica:\n\tNovissima:\t%s\n\tProxima:\t%s\n\tCōnātūs adhūc frustrātī: %d\n"
+
+#: panel-plugin/weather-summary.c:466
+msgid ""
+"\n"
+"\tMet.no sunrise API states that this version of the webservice\n"
+"\tis deprecated, and the plugin needs to be adapted to use\n"
+"\ta newer version, or it will stop working within a few months.\n"
+"\tPlease file a bug on https://gitlab.xfce.org/panel-plugins/xfce4-weather-plugin/\n"
+"\tif no one else has done so yet.\n"
+"\n"
+msgstr "\n\tAPI Met.no sunrise nūntiat hanc versiōnem servitiī interretiālis\n\tiam obsolēscere atque īnsertum ad versiōnem recentiōrem\n\taccommodandum esse; aliōquīn intrā paucōs mēnsēs fūnctiōnem dēsinet.\n\tRefer mendum in https://gitlab.xfce.org/panel-plugins/xfce4-weather-plugin/\n\tsī nēmō adhūc id rettulit.\n\n"
+
+#. calculation times
+#: panel-plugin/weather-summary.c:473
+msgid ""
+"\n"
+"Times Used for Calculations\n"
+msgstr "\nTempora ad calculātiōnēs adhibita\n"
+
+#: panel-plugin/weather-summary.c:476
+#, c-format
+msgid ""
+"\tTemperatures, wind, atmosphere and cloud data calculated\n"
+"\tfor:\t\t%s\n"
+msgstr "\tDāta dē temperātūrīs, ventō, atmosphaerā et nūbibus calculāta\n\tad:\t\t%s\n"
+
+#: panel-plugin/weather-summary.c:485
+#, c-format
+msgid ""
+"\n"
+"\tPrecipitation and the weather symbol have been calculated\n"
+"\tusing the following time interval:\n"
+"\tStart:\t%s\n"
+"\tEnd:\t%s\n"
+msgstr "\n\tPraecipitātiō et signum tempestātis calculāta sunt\n\tsecundum hoc intervāllum temporis:\n\tInitium:\t%s\n\tFīnis:\t%s\n"
+
+#. sun and moon
+#: panel-plugin/weather-summary.c:496
+msgid ""
+"\n"
+"Astronomical Data\n"
+msgstr "\nDāta astronomica\n"
+
+#: panel-plugin/weather-summary.c:499
+msgid "\tSunrise:\t\tThe sun never rises today.\n"
+msgstr "\tOrtus sōlis:\t\tHodiē sōl numquam oritur.\n"
+
+#: panel-plugin/weather-summary.c:502
+msgid "\tSunset:\t\tThe sun never sets today.\n"
+msgstr "\tOccāsus sōlis:\t\tHodiē sōl numquam occidit.\n"
+
+#: panel-plugin/weather-summary.c:506
+#, c-format
+msgid "\tSunrise:\t\t%s\n"
+msgstr "\tOrtus sōlis:\t\t%s\n"
+
+#: panel-plugin/weather-summary.c:511
+#, c-format
+msgid ""
+"\tSunset:\t\t%s\n"
+"\n"
+msgstr "\tOccāsus sōlis:\t\t%s\n\n"
+
+#: panel-plugin/weather-summary.c:517
+#, c-format
+msgid "\tMoon phase:\t%s\n"
+msgstr "\tPhasis lūnae:\t%s\n"
+
+#: panel-plugin/weather-summary.c:521
+msgid "\tMoon phase:\tUnknown\n"
+msgstr "\tPhasis lūnae:\tIgnōta\n"
+
+#: panel-plugin/weather-summary.c:526
+msgid "\tMoonrise:\tThe moon never rises today.\n"
+msgstr "\tOrtus lūnae:\tHodiē lūna numquam oritur.\n"
+
+#: panel-plugin/weather-summary.c:530
+msgid "\tMoonset:\tThe moon never sets today.\n"
+msgstr "\tOccāsus lūnae:\tHodiē lūna numquam occidit.\n"
+
+#: panel-plugin/weather-summary.c:534
+#, c-format
+msgid "\tMoonrise:\t%s\n"
+msgstr "\tOrtus lūnae:\t%s\n"
+
+#: panel-plugin/weather-summary.c:539
+#, c-format
+msgid "\tMoonset:\t%s\n"
+msgstr "\tOccāsus lūnae:\t%s\n"
+
+#: panel-plugin/weather-summary.c:544
+msgid "\tData not available, will use sane default values for night and day.\n"
+msgstr "\tDāta nōn praestō sunt, valōrēs suētī aptī noctī et diēī adhibēbuntur.\n"
+
+#. temperatures
+#: panel-plugin/weather-summary.c:550
+msgid ""
+"\n"
+"Temperatures\n"
+msgstr "\nTemperātūrae\n"
+
+#: panel-plugin/weather-summary.c:551
+msgid "Temperature"
+msgstr "Temperātūra"
+
+#: panel-plugin/weather-summary.c:552
+msgid "Dew point"
+msgstr "Punctum rōris"
+
+#: panel-plugin/weather-summary.c:553
+msgid "Apparent temperature"
+msgstr "Temperātūra percepta"
+
+#. wind
+#: panel-plugin/weather-summary.c:556
+msgid ""
+"\n"
+"Wind\n"
+msgstr "\nVentus\n"
+
+#: panel-plugin/weather-summary.c:561
+#, c-format
+msgid "\tSpeed: %s %s (%s on the Beaufort scale)\n"
+msgstr "\tVelōcitās: %s %s (%s in scālā Beaufort)\n"
+
+#: panel-plugin/weather-summary.c:573
+#, c-format
+msgid "\tDirection: %s (%s%s)\n"
+msgstr "\tDīrectiō: %s (%s%s)\n"
+
+#. precipitation
+#: panel-plugin/weather-summary.c:581
+msgid ""
+"\n"
+"Precipitation\n"
+msgstr "\nPraecipitātiō\n"
+
+#: panel-plugin/weather-summary.c:582
+msgid "Precipitation amount"
+msgstr "Quantitās praecipitātiōnis"
+
+#. atmosphere
+#: panel-plugin/weather-summary.c:585
+msgid ""
+"\n"
+"Atmosphere\n"
+msgstr "\nAtmosphaera\n"
+
+#: panel-plugin/weather-summary.c:586
+msgid "Barometric pressure"
+msgstr "Pressiō barometrica"
+
+#: panel-plugin/weather-summary.c:587
+msgid "Relative humidity"
+msgstr "Hūmiditās relātīva"
+
+#. clouds
+#: panel-plugin/weather-summary.c:590
+msgid ""
+"\n"
+"Clouds\n"
+msgstr "\nNūbēs\n"
+
+#: panel-plugin/weather-summary.c:591 panel-plugin/weather-translate.c:114
+msgid "Fog"
+msgstr "Nebula"
+
+#: panel-plugin/weather-summary.c:592
+msgid "Low clouds"
+msgstr "Humilēs nūbēs"
+
+#: panel-plugin/weather-summary.c:593
+msgid "Middle clouds"
+msgstr "Mediae nūbēs"
+
+#: panel-plugin/weather-summary.c:594
+msgid "High clouds"
+msgstr "Altae nūbēs"
+
+#: panel-plugin/weather-summary.c:595
+msgid "Cloudiness"
+msgstr "Nūbilitās"
+
+#: panel-plugin/weather-summary.c:608
+msgid ""
+"\n"
+"Credits\n"
+msgstr "\nGrātiae\n"
+
+#: panel-plugin/weather-summary.c:609
+msgid ""
+"\tEncyclopedic information partly taken from\n"
+"\t\t"
+msgstr "\tĪnfōrmātiōnēs encyclopaedicae partim dēsumptae ex\n\t\t"
+
+#: panel-plugin/weather-summary.c:610
+msgid "Wikipedia"
+msgstr "Vicipaediā"
+
+#: panel-plugin/weather-summary.c:611
+msgid ""
+"\n"
+"\tElevation and timezone data provided by\n"
+"\t\t"
+msgstr "\n\tDāta dē altitūdine et zōnā temporis praebita ā\n\t\t"
+
+#: panel-plugin/weather-summary.c:612
+msgid "GeoNames"
+msgstr "GeoNames"
+
+#: panel-plugin/weather-summary.c:614
+msgid ""
+"\n"
+"\tWeather and astronomical data from\n"
+"\t\t"
+msgstr "\n\tDāta meteorologica et astronomica ex\n\t\t"
+
+#: panel-plugin/weather-summary.c:615
+msgid "The Norwegian Meteorological Institute"
+msgstr "Institūtō Meteorologicō Norvēgicō"
+
+#: panel-plugin/weather-summary.c:665
+msgid "Today"
+msgstr "Hodiē"
+
+#: panel-plugin/weather-summary.c:667
+msgid "Tomorrow"
+msgstr "Crās"
+
+#. TRANSLATORS: Please use spaces as needed or desired to properly
+#. align the values; Monospace font is enforced with <tt> tags for
+#. alignment, and the text is enclosed in <small> tags because
+#. that looks much better and saves space.
+#: panel-plugin/weather-summary.c:687
+msgid "<b>Times used for calculations</b>\n"
+msgstr "<b>Tempora ad calculātiōnēs adhibita</b>\n"
+
+#: panel-plugin/weather-summary.c:689
+#, c-format
+msgid "<tt><small>Interval start:       %s</small></tt>\n"
+msgstr "<tt><small>Initium intervāllī:   %s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:695
+#, c-format
+msgid "<tt><small>Interval end:         %s</small></tt>\n"
+msgstr "<tt><small>Fīnis intervāllī:     %s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:701
+#, c-format
+msgid ""
+"<tt><small>Data calculated for:  %s</small></tt>\n"
+"\n"
+msgstr "<tt><small>Dāta calculāta ad:    %s</small></tt>\n\n"
+
+#: panel-plugin/weather-summary.c:707
+msgid "<b>Temperatures</b>\n"
+msgstr "<b>Temperātūrae</b>\n"
+
+#: panel-plugin/weather-summary.c:708
+#, c-format
+msgid "<tt><small>Dew point:            %s%s%s</small></tt>\n"
+msgstr "<tt><small>Punctum rōris:        %s%s%s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:712
+#, c-format
+msgid ""
+"<tt><small>Apparent temperature: %s%s%s</small></tt>\n"
+"\n"
+msgstr "<tt><small>Temperātūra percepta: %s%s%s</small></tt>\n\n"
+
+#: panel-plugin/weather-summary.c:717
+msgid "<b>Atmosphere</b>\n"
+msgstr "<b>Atmosphaera</b>\n"
+
+#: panel-plugin/weather-summary.c:718
+#, c-format
+msgid "<tt><small>Barometric pressure:  %s%s%s</small></tt>\n"
+msgstr "<tt><small>Pressiō barometrica:  %s%s%s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:722
+#, c-format
+msgid ""
+"<tt><small>Relative humidity:    %s%s%s</small></tt>\n"
+"\n"
+msgstr "<tt><small>Hūmiditās relātīva:   %s%s%s</small></tt>\n\n"
+
+#: panel-plugin/weather-summary.c:727
+msgid "<b>Precipitation</b>\n"
+msgstr "<b>Praecipitātiō</b>\n"
+
+#: panel-plugin/weather-summary.c:728
+#, c-format
+msgid ""
+"<tt><small>Amount:        %s%s%s</small></tt>\n"
+"\n"
+msgstr "<tt><small>Quantitās:     %s%s%s</small></tt>\n\n"
+
+#: panel-plugin/weather-summary.c:733
+msgid "<b>Clouds</b>\n"
+msgstr "<b>Nūbēs</b>\n"
+
+#. TRANSLATORS: Clouds percentages are aligned to the right in the
+#. tooltip, the %5s are needed for that and are used both for
+#. rounded and unrounded values.
+#: panel-plugin/weather-summary.c:737
+#, c-format
+msgid "<tt><small>Fog:           %5s%s%s</small></tt>\n"
+msgstr "<tt><small>Nebula:        %5s%s%s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:740
+#, c-format
+msgid "<tt><small>Low clouds:    %5s%s%s</small></tt>\n"
+msgstr "<tt><small>Humilēs nūbēs: %5s%s%s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:743
+#, c-format
+msgid "<tt><small>Middle clouds: %5s%s%s</small></tt>\n"
+msgstr "<tt><small>Mediae nūbēs:  %5s%s%s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:746
+#, c-format
+msgid "<tt><small>High clouds:   %5s%s%s</small></tt>\n"
+msgstr "<tt><small>Altae nūbēs:   %5s%s%s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:749
+#, c-format
+msgid "<tt><small>Cloudiness:    %5s%s%s</small></tt>"
+msgstr "<tt><small>Nūbilitās:     %5s%s%s</small></tt>"
+
+#: panel-plugin/weather-summary.c:775
+#, c-format
+msgid "<b>%s</b>\n"
+msgstr "<b>%s</b>\n"
+
+#: panel-plugin/weather-summary.c:779
+msgid "<tt><small>Sunrise: The sun never rises this day.</small></tt>\n"
+msgstr "<tt><small>Ortus sōlis: Hōc diē sōl numquam oritur.</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:783
+msgid "<tt><small>Sunset: The sun never sets this day.</small></tt>\n"
+msgstr "<tt><small>Occāsus sōlis: Hōc diē sōl numquam occidit.</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:788
+#, c-format
+msgid "<tt><small>Sunrise: %s</small></tt>\n"
+msgstr "<tt><small>Ortus sōlis: %s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:794
+#, c-format
+msgid ""
+"<tt><small>Sunset:  %s</small></tt>\n"
+"\n"
+msgstr "<tt><small>Occāsus sōlis:  %s</small></tt>\n\n"
+
+#: panel-plugin/weather-summary.c:801
+#, c-format
+msgid "<tt><small>Moon phase: %s</small></tt>\n"
+msgstr "<tt><small>Phasis lūnae: %s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:806
+msgid "<tt><small>Moon phase: Unknown</small></tt>\n"
+msgstr "<tt><small>Phasis lūnae: Ignōta</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:811
+msgid "<tt><small>Moonrise: The moon never rises this day.</small></tt>\n"
+msgstr "<tt><small>Ortus lūnae: Hōc diē lūna numquam oritur.</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:816
+msgid "<tt><small>Moonset: The moon never sets this day.</small></tt>\n"
+msgstr "<tt><small>Occāsus lūnae: Hōc diē lūna numquam occidit.</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:821
+#, c-format
+msgid "<tt><small>Moonrise: %s</small></tt>\n"
+msgstr "<tt><small>Ortus lūnae: %s</small></tt>\n"
+
+#: panel-plugin/weather-summary.c:827
+#, c-format
+msgid "<tt><small>Moonset:  %s</small></tt>"
+msgstr "<tt><small>Occāsus lūnae:  %s</small></tt>"
+
+#. daytime headers
+#: panel-plugin/weather-summary.c:1006
+msgid "Morning"
+msgstr "Māne"
+
+#: panel-plugin/weather-summary.c:1007
+msgid "Afternoon"
+msgstr "Post merīdiem"
+
+#: panel-plugin/weather-summary.c:1008
+msgid "Evening"
+msgstr "Vesper"
+
+#: panel-plugin/weather-summary.c:1009
+msgid "Night"
+msgstr "Nox"
+
+#: panel-plugin/weather-summary.c:1215
+msgid "Weather Report"
+msgstr "Nūntium tempestātis"
+
+#: panel-plugin/weather-summary.c:1268
+msgid "No location selected."
+msgstr "Nūllus locus sēlēctus est."
+
+#: panel-plugin/weather-summary.c:1268
+msgid "Please set a location in the plugin settings."
+msgstr "Quaesō, cōnstitue locum in optiōnibus īnsertī."
+
+#: panel-plugin/weather-summary.c:1270
+msgid "Currently no data available."
+msgstr "Nunc nūlla dāta praestō sunt."
+
+#: panel-plugin/weather-summary.c:1277
+msgid "Plugin settings..."
+msgstr "Optiōnēs īnsertī..."
+
+#: panel-plugin/weather-summary.c:1291
+msgid "_Forecast"
+msgstr "_Praedictiō"
+
+#: panel-plugin/weather-summary.c:1294
+msgid "_Details"
+msgstr "Dē_scrīptiō"
+
+#. TRANSLATORS: Moon phases
+#: panel-plugin/weather-translate.c:33
+msgid "New moon"
+msgstr "Lūna nova"
+
+#: panel-plugin/weather-translate.c:34
+msgid "Waxing crescent"
+msgstr "Lūna corniculāta crescēns"
+
+#: panel-plugin/weather-translate.c:35
+msgid "First quarter"
+msgstr "Quadrāns prīmus"
+
+#: panel-plugin/weather-translate.c:36
+msgid "Waxing gibbous"
+msgstr "Lūna crescēns maiōre parte illūmināta"
+
+#: panel-plugin/weather-translate.c:37
+msgid "Full moon"
+msgstr "Lūna plēna"
+
+#: panel-plugin/weather-translate.c:38
+msgid "Waning gibbous"
+msgstr "Lūna dēcrēscēns maiōre parte illūmināta"
+
+#: panel-plugin/weather-translate.c:39
+msgid "Third quarter"
+msgstr "Quadrāns tertius"
+
+#: panel-plugin/weather-translate.c:40
+msgid "Waning crescent"
+msgstr "Lūna corniculāta dēcrēscēns"
+
+#. * TRANSLATORS: How these symbols are named and defined is explained at
+#. * http://om.yr.no/forklaring/symbol/ and
+#. https://api.met.no/faq.html#symbols.
+#. * To be more concise / shorter, the plugin uses names that deviate a bit
+#. from yr.no, so that
+#. * they fit well in the tooltip, forecast tab etc.
+#. *
+#. * More information can be obtained from the following pages:
+#. *
+#. http://www.theweathernetwork.com/weathericons/?product=weathericons&pagecontent=index
+#. *
+#. http://www.theweathernetwork.com/index.php?product=help&placecode=cabc0164&pagecontent=helpicons
+#. * http://www.mir-co.net/sonstiges/wetterausdruecke.htm
+#. * The latter page is in German, but it contains a symbol table with
+#. Norwegian descriptions.
+#. Symbols 16-19 are used for polar days (unused beginning with API version
+#. 1.2)
+#: panel-plugin/weather-translate.c:64 panel-plugin/weather-translate.c:117
+msgid "Sunny"
+msgstr "Sōl lūcet"
+
+#: panel-plugin/weather-translate.c:64 panel-plugin/weather-translate.c:117
+msgid "Clear"
+msgstr "Caelum serēnum"
+
+#: panel-plugin/weather-translate.c:65 panel-plugin/weather-translate.c:118
+msgid "Lightly cloudy"
+msgstr "Caelum leviter nūbilum"
+
+#: panel-plugin/weather-translate.c:66
+msgid "Partly cloudy"
+msgstr "Caelum partim nūbilum"
+
+#: panel-plugin/weather-translate.c:67
+msgid "Cloudy"
+msgstr "Caelum nūbilum"
+
+#. *
+#. http://www.theweathernetwork.com/weathericons/?product=weathericons&pagecontent=index:
+#. *   "Showers – Some sun is expected, interspersed with showers from
+#. *    time to time. As opposed to rain, showers describe liquid
+#. *    precipitation that can vary greatly in intensity over a short
+#. *    amount of time. [...] Precipitation may be locally heavy for
+#. *    short amounts of time."
+#: panel-plugin/weather-translate.c:77 panel-plugin/weather-translate.c:119
+msgid "Rain showers"
+msgstr "Imbrēs"
+
+#. *
+#. http://www.theweathernetwork.com/weathericons/?product=weathericons&pagecontent=index:
+#. *   "Thunder Showers - Intermittent rain showers with thunder and
+#. lightning, generally
+#. *    short-lived."
+#: panel-plugin/weather-translate.c:84
+msgid "Thunder showers"
+msgstr "Imbrēs cum tonitrū"
+
+#. Analogues to "Rain showers"
+#: panel-plugin/weather-translate.c:87
+msgid "Sleet showers"
+msgstr "Imbrēs nivis pluviaeque"
+
+#: panel-plugin/weather-translate.c:88 panel-plugin/weather-translate.c:120
+msgid "Snow showers"
+msgstr "Imbrēs nivis"
+
+#. It's raining, usually incessantly, but not heavily.
+#: panel-plugin/weather-translate.c:91
+msgid "Light rain"
+msgstr "Pluvia levis"
+
+#. Heavy, usually incessant rain. met.no now uses "heavy rain", but personally
+#. I find light
+#. * rain and rain somewhat better. Symbol names indicate this is the way
+#. met.no did it some
+#. * time ago.
+#: panel-plugin/weather-translate.c:96
+msgid "Rain"
+msgstr "Pluvia"
+
+#: panel-plugin/weather-translate.c:98
+msgid "Rain with thunder"
+msgstr "Pluvia cum tonitrū"
+
+#. Sleet is a mixture of rain and snow, but it's not hail.
+#: panel-plugin/weather-translate.c:101
+msgid "Sleet"
+msgstr "Nix pluviaque"
+
+#: panel-plugin/weather-translate.c:103
+msgid "Snow"
+msgstr "Nix"
+
+#. * http://en.wikipedia.org/wiki/Thundersnow:
+#. *   "Thundersnow, also known as a winter thunderstorm or a thunder
+#. snowstorm, is a relatively
+#. *    rare kind of thunderstorm with snow falling as the primary
+#. precipitation instead of
+#. *    rain. It typically falls in regions of strong upward motion within the
+#. cold sector of an
+#. *    extratropical cyclone."
+#: panel-plugin/weather-translate.c:112
+msgid "Thundersnow"
+msgstr "Nix cum tonitrū"
+
+#. Same as symbols 1-15, but with thunder
+#: panel-plugin/weather-translate.c:123
+msgid "Sleet showers with thunder"
+msgstr "Imbrēs nivis pluviaeque cum tonitrū"
+
+#: panel-plugin/weather-translate.c:124
+msgid "Snow showers with thunder"
+msgstr "Imbrēs nivis cum tonitrū"
+
+#: panel-plugin/weather-translate.c:125
+msgid "Light rain with thunder"
+msgstr "Pluvia levis cum tonitrū"
+
+#: panel-plugin/weather-translate.c:126
+msgid "Sleet with thunder"
+msgstr "Nix pluviaque cum tonitrū"
